@@ -5,19 +5,19 @@ return {
   lazy = false,
   version = false, -- stable version
   opts = {
-    provider = "openai", -- Tu pourras changer en "claude" ou "ollama" plus tard
-    -- Ajoute ici tes préférences plus tard
+    provider = "openai", -- You can change to "claude" or "ollama" later
+    -- Add your preferences here later
   },
-  -- On demande à Lazy de compiler le plugin (besoin de 'make' et 'cargo')
+  -- Ask Lazy to compile the plugin (requires 'make' and 'cargo')
   build = "make",
   dependencies = {
     "stevearc/dressing.nvim",
     "nvim-lua/plenary.nvim",
     "MunifTanjim/nui.nvim",
-    --- Les icônes et le parser de code
+    --- Icons and code parser
     "nvim-tree/nvim-web-devicons",
     {
-      -- Support pour les images (si tu veux coller des screenshots au chat !)
+      -- Support for images (if you want to paste screenshots into the chat!)
       "HakonHarnes/img-clip.nvim",
       event = "VeryLazy",
       opts = {
@@ -29,7 +29,7 @@ return {
       },
     },
     {
-      -- Permet de voir les suggestions dans la barre de complétion
+      -- Allows you to see suggestions in the completion bar
       "MeanderingProgrammer/render-markdown.nvim",
       opts = { file_types = { "markdown", "Avante" } },
       ft = { "markdown", "Avante" },

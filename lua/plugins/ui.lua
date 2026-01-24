@@ -18,22 +18,42 @@ return {
   {
     "nvim-neo-tree/neo-tree.nvim",
     opts = {
+      filesystem = {
+        filtered_items = {
+          visible = true, -- Allows viewing files even if they are filtered
+          hide_dotfiles = false, -- Show .env, .gitignore, etc.
+          hide_gitignored = false, -- Show files in the gitignore
+        },
+      },
       window = {
-        width = 20,
-        hidden = true,
-        ignored = true,
+        width = 10, -- Your custom width
       },
     },
   },
 
-  -- Terminal config 'vertical mode'
+  -- Snacks config
   {
     "folke/snacks.nvim",
     opts = {
+      lazygit = {
+        -- cmd = "lg", -- Use 'lg' command for lazygit if available
+        win = {
+          style = "float",
+          position = "float",
+          width = 0.8, -- 90% of the screen
+          height = 0.8, -- 90% of the screen
+        },
+      },
+      explorer = {
+        hidden = true, -- Display hidden files
+        ignored = true, -- Display ignored files
+        exclude = { ".git" }, -- Exclude .git folder
+      },
       terminal = {
         win = {
           position = "right",
-          width = 0.3, -- 20% of the screen width
+          width = 0.25, -- 25% of the screen
+          style = "terminal",
         },
       },
     },
