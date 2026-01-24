@@ -10,3 +10,7 @@ vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
 vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
 vim.api.nvim_set_hl(0, "NormalNC", { bg = "none" })
 vim.api.nvim_set_hl(0, "Column", { bg = "none" })
+
+-- Relative line numbers except in terminal and help buffers
+vim.opt.relativenumber = false
+vim.opt.number = true

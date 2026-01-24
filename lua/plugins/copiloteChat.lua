@@ -13,7 +13,7 @@ return {
         tool = "󰊳  Tool ",
       },
       window = {
-        width = 0.3,
+        width = 0.2,
       },
     }
   end,

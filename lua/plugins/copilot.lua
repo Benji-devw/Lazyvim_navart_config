@@ -10,8 +10,10 @@ return {
       hide_during_completion = vim.g.ai_cmp,
       keymap = {
         accept = false, -- handled by nvim-cmp / blink.cmp
-        next = "<M-]>",
-        prev = "<M-[>",
+        -- accept_word = "<M-w>",    -- Alt
+        -- accept_line = "<M-a>",
+        next = "<M-n>",
+        prev = "<M-p>",
       },
     },
     panel = { enabled = false },

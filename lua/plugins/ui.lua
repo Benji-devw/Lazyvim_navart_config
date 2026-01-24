@@ -5,10 +5,35 @@ return {
     "folke/zen-mode.nvim",
     opts = {
       window = {
-        width = 120,
+        width = 140,
         options = {
           number = true,
           relativenumber = true,
+        },
+      },
+    },
+  },
+
+  -- Explorer tree config
+  {
+    "nvim-neo-tree/neo-tree.nvim",
+    opts = {
+      window = {
+        width = 20,
+        hidden = true,
+        ignored = true,
+      },
+    },
+  },
+
+  -- Terminal config 'vertical mode'
+  {
+    "folke/snacks.nvim",
+    opts = {
+      terminal = {
+        win = {
+          position = "right",
+          width = 0.3, -- 20% of the screen width
         },
       },
     },

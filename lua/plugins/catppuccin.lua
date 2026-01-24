@@ -2,6 +2,7 @@ return {
   {
     "catppuccin/nvim",
     name = "catppuccin",
+    -- #001B28        -- bground colorscheme
     priority = 1000, -- Très important : charge le thème avant tout le reste
     opts = {
       flavour = "mocha", -- Le thème que vous voulez utiliser
