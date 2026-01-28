@@ -1,4 +1,5 @@
 return {
+  -- :Copilot status
   "zbirenbaum/copilot.lua",
   cmd = "Copilot",
   build = ":Copilot auth",

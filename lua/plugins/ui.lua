@@ -58,4 +58,18 @@ return {
       },
     },
   },
+
+  -- Todo comments configuration
+  {
+    "folke/todo-comments.nvim",
+    opts = {
+      keywords = {
+        FIXME = { icon = " ", color = "error", alt = { "BUG", "FIXIT", "ISSUE" } },
+        TODO = { icon = " ", color = "info" },
+        -- Tu peux ajouter des catégories perso ici
+        REVIEW = { icon = " ", color = "warning" },
+        WARN = { icon = " ", color = "warning", alt = { "WARNING", "XXX" } },
+      },
+    },
+  },
 }

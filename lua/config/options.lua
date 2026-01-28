@@ -15,5 +15,5 @@ vim.api.nvim_set_hl(0, "Column", { bg = "none" })
 vim.opt.relativenumber = false
 vim.opt.number = true
 
-vim.opt.wrap = true
+vim.opt.wrap = false
 vim.opt.linebreak = true
